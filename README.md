@@ -20,7 +20,7 @@ An interactive **Streamlit** analytics dashboard that ingests campaign spreadshe
 ### Architecture
 
 <div align="center">
-  <img src="./assets/architecture.svg" alt="Ad Analysis Dashboard Architecture" width="100%" />
+  <img src="./assets/architecture.svg?v=2" alt="Ad Analysis Dashboard Architecture" width="100%" />
 </div>
 
 ---
